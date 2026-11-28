@@ -2,7 +2,7 @@
 
 Inter BBS Oneliners (IBOL)     ▄ ▄ ▄
 for Synchronet                 █████
-Version 0.260502               ▐▄█▄▌ cf
+Version 0.261128               ▐▄█▄▌ cf
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 by Craig Hendricks
 codefenix@conchaos.synchro.net
@@ -107,7 +107,7 @@ function main() {
 
                     var msgBase = new MsgBase(settings.messageBase);
                     msgBase.open();
-                    msgBase.save_msg(header, body);
+                    msgBase.save_msg(header, body + "|07|16"); // cancel any pipe colors that were used
                     msgBase.close();
 
                     // new post was successfully added. :::::::::::::::::::::::::::::::

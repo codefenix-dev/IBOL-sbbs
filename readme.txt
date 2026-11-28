@@ -1,5 +1,5 @@
 Inter BBS Oneliners (IBOL) for Synchronet
-Version 0.260502
+Version 0.261128
 
 Initial version by Andrew Pamment (aka apam) (no version #)
 
@@ -122,6 +122,12 @@ oneliners, also delete "ibol.lr".
 
 Change log:
 ---------------------------------------------------------------
+
+Version 0.261128 - Nov 28, 2026:
+
+ > Add |07|16 to the end of all posted messages, to cancel
+   any foreground and background colors that were used.
+
 
 Version 0.261009 - Oct 9, 2026:
 
